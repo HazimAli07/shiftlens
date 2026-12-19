@@ -1,8 +1,18 @@
 # ShiftLens
 
+[![ShiftLens industrial vision workbench](shiftlens-cover.png)](https://hazimali07.github.io/shiftlens/)
+
 **Industrial vision workbench by Hazim Ali.** Inspect images across 12 object categories directly in Chrome, compare two detectors, review patch heatmaps, and export a session as CSV. Images stay in the browser.
 
 [Open the workbench](https://hazimali07.github.io/shiftlens/) · [Download the source and trained weights](ShiftLens-v1.0.zip) · [View the Databricks notebook](ShiftLens_Benchmark.ipynb) · [Benchmark JSON](benchmark.json)
+
+## Review one image
+
+1. Open the workbench and select a held-out sample for one of the VisA object categories.
+2. Compare the template and CNN heatmaps for that same input. Check where the two methods flag different regions.
+3. Export the session CSV and compare the result with the dataset-level benchmark below.
+
+Patch retrieval is evaluated in the Python benchmark. The browser runs the template and CNN detectors.
 
 ## Engineering result
 
